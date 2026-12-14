@@ -1,7 +1,7 @@
 name: Daily Anniversary Reminder
 
 on:
-    schedule:
+  schedule:
     - cron: '17 0 * * *'
       timezone: 'America/Los_Angeles'   # 美西 00:17 = 芝加哥 02:17
   workflow_dispatch:
